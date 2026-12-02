@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**14** solved · 8 problems · 0 labs · 4 math · 2 intuition
+**15** solved · 8 problems · 0 labs · 4 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -35,6 +35,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-01 | [solution](intuition/match-score-match-score) |
+| [Stacking straight lines](https://www.deep-ml.com/intuition/stacking-straight-lines) | easy | 2026-12-02 | [solution](intuition/stacking-straight-lines-stacking-straight-lines) |
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-01 | [solution](intuition/walk-downhill-walk-downhill) |
 
 ---
